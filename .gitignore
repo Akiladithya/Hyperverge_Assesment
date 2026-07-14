@@ -1,0 +1,42 @@
+# ── Datasets (downloaded from server, not committed) ──────────────────────────
+datasets/
+
+# ── Trained model checkpoints ─────────────────────────────────────────────────
+baseline_model/
+deberta_model/
+regularized_model/
+ckpt/
+ckpt_deberta/
+ckpt_reg/
+
+# ── Prediction output files ───────────────────────────────────────────────────
+predictions.json
+predictions_deberta.json
+predictions_regularized.json
+predictions_clean.json
+val_predictions.json
+val_predictions_deberta.json
+val_predictions_regularized.json
+val_predictions_exp1.json
+
+# ── Python cache ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+
+# ── Jupyter / IDE ─────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.egg-info/
+
+# ── OS noise ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
